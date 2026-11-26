@@ -1,0 +1,67 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fce4ec;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.login-container {
+    background: #fff1f1;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-align: left; /* Sangría al contenido */
+    max-width: 350px;
+    width: 90%;
+}
+
+.logo {
+    display: block;
+    max-width: 80px;
+    margin: 0 auto 15px auto; /* Centra el logo y le da margen inferior */
+    border-radius: 10px;
+}
+
+h2 {
+    color: #ff7cb9;
+    margin-bottom: 10px;
+    text-align: center; /* Centra el texto */
+}
+
+form {
+    padding-left: 10px; /* Sangría general */
+    padding-right: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button {
+    background-color: #ff7cb9;
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover {
+    background-color: #e11e79;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+}

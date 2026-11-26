@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Productos - Sarevat Varietes</title>
+    <meta name="description" content="Descubre nuestra colección de cosméticos naturales y cuidado personal. Productos de alta calidad para tu belleza.">
+    <link rel="shortcut icon" type="image/x-icon" href="imgs/WhatsApp_Image_2024-10-31_at_10.45.55_AM-removebg-preview.png">
+    <link rel="stylesheet" href="css/stylesprod.css">
+    <!-- Fuentes de Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- AOS (Animate On Scroll) -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+   
+    <header id="header">
+        <div class="logo-container">
+            <img src="imgs/WhatsApp_Image_2024-10-31_at_10.45.55_AM-removebg-preview.png" alt="Logo Sarevat Varietes" class="logo">
+        </div>
+        
+        <div class="menu-secundario">
+            <a href="index.html" class="menu-link"><i class="fas fa-home"></i> Inicio</a>
+            <a href="productos.html" class="menu-link active"><i class="fas fa-soap"></i> Cosméticos</a>
+            <a href="looks-modas.html" class="menu-link"><i class="fas fa-tshirt"></i> Looks y Modas</a>
+            <a href="coloracion.html" class="menu-link"><i class="fas fa-palette"></i> Coloración</a>
+            <a href="cuidado-capilar.html" class="menu-link"><i class="fas fa-pump-soap"></i> Cuidado Capilar</a>
+            <a href="maquillaje.html" class="menu-link"><i class="fas fa-magic"></i> Maquillaje</a>
+        </div>
+        
+        <div class="nav-toggle">
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle"><i class="fas fa-bars"></i></label>
+        </div>
+    </header>
+    
+    <nav class="mobile-nav">
+        <a href="index.html"><i class="fas fa-home"></i> Inicio</a>
+        <a href="productos.html"><i class="fas fa-soap"></i> Cosméticos</a>
+        <a href="looks-modas.html"><i class="fas fa-tshirt"></i> Looks y Modas</a>
+        <a href="coloracion.html"><i class="fas fa-palette"></i> Coloración</a>
+        <a href="cuidado-capilar.html"><i class="fas fa-pump-soap"></i> Cuidado Capilar</a>
+        <a href="maquillaje.html"><i class="fas fa-magic"></i> Maquillaje</a>
+        <a href="blog.html"><i class="fas fa-blog"></i> Blog</a>
+        <a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a>
+    </nav>
+
+    <main>
+        <!-- Banner de cabecera de productos -->
+        <section id="productos-banner">
+            <div class="banner-overlay">
+                <h1 class="animated-heading">NUESTROS PRODUCTOS</h1>
+                <p class="tagline">Descubre nuestra colección de cosméticos naturales</p>
+            </div>
+        </section>
+        
+        <!-- Categorías de productos -->
+        <section id="categorias-productos" data-aos="fade-up">
+            <h2 class="section-title">CATEGORÍAS</h2>
+            <p class="section-subtitle">Explora nuestra amplia gama de productos organizados por categorías</p>
+            
+            <div class="categorias-container">
+                <div class="categoria-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="categoria-image">
+                        <img src="imgs/Crema.jpg" alt="Cuidado Facial">
+                        <div class="categoria-overlay">
+                            <h3>Cuidado Facial</h3>
+                            <a href="#facial" class="categoria-button">Ver Productos</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="categoria-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="categoria-image">
+                        <img src="imgs/Champú reparador.png" alt="Cuidado Capilar">
+                        <div class="categoria-overlay">
+                            <h3>Cuidado Capilar</h3>
+                            <a href="#capilar" class="categoria-button">Ver Productos</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="categoria-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="categoria-image">
+                        <img src="imgs/Base de maquillaje.webp" alt="Maquillaje">
+                        <div class="categoria-overlay">
+                            <h3>Maquillaje</h3>
+                            <a href="#maquillaje" class="categoria-button">Ver Productos</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="categoria-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="categoria-image">
+                        <img src="imgs/Protector solar.jpg" alt="Protección Solar">
+                        <div class="categoria-overlay">
+                            <h3>Protección Solar</h3>
+                            <a href="#solar" class="categoria-button">Ver Productos</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Productos Cuidado Facial -->
+        <section id="facial" class="productos-seccion" data-aos="fade-up">
+            <h2 class="section-title">CUIDADO FACIAL</h2>
+            <p class="section-subtitle">Productos especializados para el cuidado y belleza de tu rostro</p>
+            
+            <div class="productos-grid">
+                <div class="producto-item" data-aos="fade-up">
+                    <div class="producto-badge">Nuevo</div>
+                    <div class="producto-image">
+                        <img src="imgs/Crema.jpg" alt="Crema Hidratante">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Crema Hidratante</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.5)</span>
+                        </div>
+                        <p class="producto-description">Hidratación profunda para todo tipo de piel con vitamina E y aloe vera</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="producto-badge bestseller">Bestseller</div>
+                    <div class="producto-image">
+                        <img src="imgs/aceite f.avif" alt="Aceite Facial">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Aceite Facial</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <p class="producto-description">Nutrición intensa con aceites naturales de jojoba y argán</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="producto-image">
+                        <img src="imgs/Protector solar.jpg" alt="Protector Solar Facial">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Protector Solar Facial</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <p class="producto-description">Protección UVA/UVB SPF 50 con ingredientes naturales</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="producto-image">
+                        <img src="imgs/Crema.jpg" alt="Sérum Facial">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Sérum Facial Antiarrugas</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <p class="producto-description">Fórmula concentrada con ácido hialurónico y vitamina C</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ver-mas">
+                <a href="#" class="ver-mas-button">Ver Todos los Productos <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+        
+        <!-- Productos Cuidado Capilar -->
+        <section id="capilar" class="productos-seccion" data-aos="fade-up">
+            <h2 class="section-title">CUIDADO CAPILAR</h2>
+            <p class="section-subtitle">Productos para un cabello saludable, brillante y lleno de vida</p>
+            
+            <div class="productos-grid">
+                <div class="producto-item" data-aos="fade-up">
+                    <div class="producto-image">
+                        <img src="imgs/Champú reparador.png" alt="Champú Reparador">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Champú Reparador</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <p class="producto-description">Recupera el brillo natural de tu cabello con extractos botánicos</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="producto-badge">Nuevo</div>
+                    <div class="producto-image">
+                        <img src="imgs/Acondicionador.jpg" alt="Acondicionador Hidratante">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Acondicionador Hidratante</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.6)</span>
+                        </div>
+                        <p class="producto-description">Desenreda y suaviza el cabello con aceites naturales</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="producto-badge bestseller">Bestseller</div>
+                    <div class="producto-image">
+                        <img src="imgs/Mascarilla capilar.jpg" alt="Mascarilla Capilar">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Mascarilla Capilar Nutritiva</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <p class="producto-description">Tratamiento intensivo para cabello dañado con manteca de karité</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="producto-image">
+                        <img src="imgs/Champú reparador.png" alt="Sérum Capilar">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Sérum Capilar Puntas Abiertas</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <i class="far fa-star"></i>
+                            <span>(3.5)</span>
+                        </div>
+                        <p class="producto-description">Reparación instantánea para puntas abiertas con aceite de argán</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ver-mas">
+                <a href="#" class="ver-mas-button">Ver Todos los Productos <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+        
+        <!-- Productos Maquillaje -->
+        <section id="maquillaje" class="productos-seccion" data-aos="fade-up">
+            <h2 class="section-title">MAQUILLAJE</h2>
+            <p class="section-subtitle">Resalta tu belleza natural con nuestros productos de maquillaje</p>
+            
+            <div class="productos-grid">
+                <div class="producto-item" data-aos="fade-up">
+                    <div class="producto-badge bestseller">Bestseller</div>
+                    <div class="producto-image">
+                        <img src="imgs/Base de maquillaje.webp" alt="Base de Maquillaje">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Base de Maquillaje Natural</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.8)</span>
+                        </div>
+                        <p class="producto-description">Cobertura media con acabado natural y efecto luminoso</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="producto-image">
+                        <img src="imgs/Base de maquillaje.webp" alt="Corrector de Ojeras">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Corrector de Ojeras</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <p class="producto-description">Alta cobertura y larga duración con ingredientes naturales</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="producto-badge">Nuevo</div>
+                    <div class="producto-image">
+                        <img src="imgs/Base de maquillaje.webp" alt="Paleta de Sombras">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Paleta de Sombras Naturales</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <p class="producto-description">12 tonos mate y satinados para looks naturales y sofisticados</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="producto-image">
+                        <img src="imgs/Base de maquillaje.webp" alt="Labial Hidratante">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Labial Hidratante</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <i class="far fa-star"></i>
+                            <span>(3.7)</span>
+                        </div>
+                        <p class="producto-description">Hidratación intensa y color duradero con manteca de karité</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ver-mas">
+                <a href="#" class="ver-mas-button">Ver Todos los Productos <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+        
+        <!-- Productos Protección Solar -->
+        <section id="solar" class="productos-seccion" data-aos="fade-up">
+            <h2 class="section-title">PROTECCIÓN SOLAR</h2>
+            <p class="section-subtitle">Protege tu piel de los rayos solares con nuestros productos especializados</p>
+            
+            <div class="productos-grid">
+                <div class="producto-item" data-aos="fade-up">
+                    <div class="producto-badge">Nuevo</div>
+                    <div class="producto-image">
+                        <img src="imgs/Protector solar.jpg" alt="Protector Solar Corporal">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Protector Solar Corporal SPF 50</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>(4.7)</span>
+                        </div>
+                        <p class="producto-description">Protección UVA/UVB con ingredientes naturales y antioxidantes</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="producto-image">
+                        <img src="imgs/Protector solar.jpg" alt="Protector Solar Facial">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Protector Solar Facial SPF 30</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>(4.0)</span>
+                        </div>
+                        <p class="producto-description">Textura ligera y no grasa, ideal para uso diario</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="producto-badge bestseller">Bestseller</div>
+                    <div class="producto-image">
+                        <img src="imgs/Protector solar.jpg" alt="Protector Solar en Spray">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>Protector Solar en Spray SPF 30</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>(5.0)</span>
+                        </div>
+                        <p class="producto-description">Fácil aplicación y resistente al agua hasta 80 minutos</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+                
+                <div class="producto-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="producto-image">
+                        <img src="imgs/Protector solar.jpg" alt="After Sun">
+                        <div class="producto-overlay">
+                            <div class="overlay-icons">
+                                <a href="#" class="icon-button"><i class="fas fa-eye"></i></a>
+                                <a href="#" class="icon-button"><i class="fas fa-heart"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="producto-info">
+                        <h3>After Sun Calmante</h3>
+                        <div class="producto-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <i class="far fa-star"></i>
+                            <span>(3.6)</span>
+                        </div>
+                        <p class="producto-description">Ayuda a calmar la piel después de la exposición solar con aloe vera</p>
+                        <a href="#" class="producto-button">Ver Detalles</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="ver-mas">
+                <a href="#" class="ver-mas-button">Ver Todos los Productos <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </section>
+        
+        <!-- Banner de promoción -->
+        <section id="promo-banner" data-aos="fade-up">
+            <div class="promo-container">
+                <div class="promo-content">
+                    <h2>PRODUCTOS NATURALES PARA TU BELLEZA</h2>
+                    <p>Descubre nuestra línea eco-friendly con ingredientes orgánicos</p>
+                    <a href="#" class="promo-button">Explorar Ahora</a>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Testimonios -->
+        <section id="testimonios" data-aos="fade-up">
+            <h2 class="section-title">OPINIONES DE CLIENTES</h2>
+            <p class="section-subtitle">Lo que dicen nuestros clientes sobre nuestros productos</p>
+            
+            <div class="testimonios-container">
+                <div class="testimonio-item" data-aos="fade-up">
+                    <div class="testimonio-avatar">
+                        <img src="/api/placeholder/100/100" alt="Cliente 1">
+                    </div>
+                    <div class="testimonio-contenido">
+                        <div class="testimonio-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonio-texto">"Los productos de cuidado facial han transformado mi piel. La crema hidratante es mi favorita, ¡no puedo vivir sin ella!"</p>
+                        <p class="testimonio-autor">María González</p>
+                    </div>
+                </div>
+                
+                <div class="testimonio-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="testimonio-avatar">
+                        <img src="/api/placeholder/100/100" alt="Cliente 2">
+                    </div>
+                    <div class="testimonio-contenido">
+                        <div class="testimonio-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <p class="testimonio-texto">"La mascarilla capilar nutritiva ha devuelto la vida a mi cabello dañado. Los resultados fueron visibles desde la primera aplicación."</p>
+                        <p class="testimonio-autor">Carlos Martínez</p>
+                    </div>
+                </div>
+                
+                <div class="testimonio-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="testimonio-avatar">
+                        <img src="/api/placeholder/100/100" alt="Cliente 3">
+                    </div>
+                    <div class="testimonio-contenido">
+                        <div class="testimonio-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonio-texto">"La base de maquillaje natural es simplemente perfecta. Da una cobertura increíble y al mismo tiempo se siente muy ligera en la piel."</p>
+                        <p class="testimonio-autor">Laura Pérez</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-container">
+            <div class="footer-column">
+                <img src="imgs/WhatsApp_Image_2024-10-31_at_10.45.55_AM-removebg-preview.png" alt="Logo Sarevat Varietes" class="footer-logo">
+                <p>En Sarevat Varietes, ofrecemos productos de alta calidad para realzar tu belleza natural con ingredientes cuidadosamente seleccionados.</p>
+                <div class="footer-social">
+                    <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="social-icon"><i class="fab fa-pinterest"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Inicio</a></li>
+                    <li><a href="productos.html">Cosméticos</a></li>
+                    <li><a href="looks-modas.html">Looks y Modas</a></li>
+                    <li><a href="coloracion.html">Coloración</a></li>
+                    <li><a href="cuidado-capilar.html">Cuidado Capilar</a></li>
+                    <li><a href="maquillaje.html">Maquillaje</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Atención al Cliente</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Envíos y Entregas</a></li>
+                    <li><a href="#">Política de Devoluciones</a></li>
+                    <li><a href="#">Preguntas Frecuentes</a></li>
+                    <li><a href="#">Términos y Condiciones</a></li>
+                    <li><a href="#">Política de Privacidad</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3>Boletín Informativo</h3>
+                <p>Suscríbete para recibir ofertas exclusivas y novedades sobre nuestros productos</p>
+                <div class="newsletter">
+                    <input type="email" placeholder="Tu correo electrónico">
+                    <button type="submit">Suscribirse</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sarevat Varietes. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    
+    <!-- JavaScript -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        // Inicializar AOS (Animate On Scroll)
+        AOS.init({
+            duration: 800,
+            easing: 'ease',
+            once: true
+        });
+        
+        // Menú móvil toggle
+        document.getElementById('menu-toggle').addEventListener('change', function() {
+            document.querySelector('.mobile-nav').style.display = this.checked ? 'flex' : 'none';
+        });
+        
+        // Scroll suave para enlaces internos
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
