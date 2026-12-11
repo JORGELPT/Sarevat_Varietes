@@ -11,7 +11,7 @@ function crearPool() {
   if (!url || url.includes("TU_CONTRASENA")) {
     throw new Error("Falta la contraseña: escríbela en api/.env (DATABASE_URL)");
   }
-  return new Pool({ connectionString: url, connectionTimeoutMillis: 8000 });
+  return new Pool({ connectionString: url, connectionTimeoutMillis: 30000 });
 }
 
 module.exports = { crearPool };
