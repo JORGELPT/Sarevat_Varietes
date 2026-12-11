@@ -48,7 +48,24 @@ function crearServidor(consultar) {
   });
 }
 
-module.exports = { crearServidor };
+// Vercel necesita que se exporte una función que atienda cada visita
+let servidorVercel;
+function manejador(req, res) {
+  if (!servidorVercel) {
+    let pool;
+    try {
+      pool = crearPool();
+      pool.on("error", (error) => console.error(error.message));
+    } catch (error) {
+      console.error(error.message);
+    }
+    const consultar = (sql) => (pool ? pool.query(sql) : Promise.reject(new Error("Sin conexión")));
+    servidorVercel = crearServidor(consultar);
+  }
+  servidorVercel.emit("request", req, res);
+}
+manejador.crearServidor = crearServidor;
+module.exports = manejador;
 
 if (require.main === module) {
   let pool;
