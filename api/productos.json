@@ -1,0 +1,146 @@
+[
+  {
+    "categoria": "facial",
+    "nombre": "Crema Hidratante",
+    "descripcion": "Hidratación profunda para todo tipo de piel con vitamina E y aloe vera",
+    "imagen": "imgs/Crema.jpg",
+    "calificacion": 4.5,
+    "etiqueta": "Nuevo",
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "facial",
+    "nombre": "Aceite Facial",
+    "descripcion": "Nutrición intensa con aceites naturales de jojoba y argán",
+    "imagen": "imgs/aceite f.avif",
+    "calificacion": 5,
+    "etiqueta": "Bestseller",
+    "etiqueta_clase": "bestseller"
+  },
+  {
+    "categoria": "facial",
+    "nombre": "Protector Solar Facial",
+    "descripcion": "Protección UVA/UVB SPF 50 con ingredientes naturales",
+    "imagen": "imgs/Protector solar.jpg",
+    "calificacion": 4.7,
+    "etiqueta": null,
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "facial",
+    "nombre": "Sérum Facial Antiarrugas",
+    "descripcion": "Fórmula concentrada con ácido hialurónico y vitamina C",
+    "imagen": "imgs/Crema.jpg",
+    "calificacion": 4,
+    "etiqueta": null,
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "capilar",
+    "nombre": "Champú Reparador",
+    "descripcion": "Recupera el brillo natural de tu cabello con extractos botánicos",
+    "imagen": "imgs/Champú reparador.png",
+    "calificacion": 4,
+    "etiqueta": null,
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "capilar",
+    "nombre": "Acondicionador Hidratante",
+    "descripcion": "Desenreda y suaviza el cabello con aceites naturales",
+    "imagen": "imgs/Acondicionador.jpg",
+    "calificacion": 4.6,
+    "etiqueta": "Nuevo",
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "capilar",
+    "nombre": "Mascarilla Capilar Nutritiva",
+    "descripcion": "Tratamiento intensivo para cabello dañado con manteca de karité",
+    "imagen": "imgs/Mascarilla capilar.jpg",
+    "calificacion": 5,
+    "etiqueta": "Bestseller",
+    "etiqueta_clase": "bestseller"
+  },
+  {
+    "categoria": "capilar",
+    "nombre": "Sérum Capilar Puntas Abiertas",
+    "descripcion": "Reparación instantánea para puntas abiertas con aceite de argán",
+    "imagen": "imgs/Champú reparador.png",
+    "calificacion": 3.5,
+    "etiqueta": null,
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "maquillaje",
+    "nombre": "Base de Maquillaje Natural",
+    "descripcion": "Cobertura media con acabado natural y efecto luminoso",
+    "imagen": "imgs/Base de maquillaje.webp",
+    "calificacion": 4.8,
+    "etiqueta": "Bestseller",
+    "etiqueta_clase": "bestseller"
+  },
+  {
+    "categoria": "maquillaje",
+    "nombre": "Corrector de Ojeras",
+    "descripcion": "Alta cobertura y larga duración con ingredientes naturales",
+    "imagen": "imgs/Base de maquillaje.webp",
+    "calificacion": 4,
+    "etiqueta": null,
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "maquillaje",
+    "nombre": "Paleta de Sombras Naturales",
+    "descripcion": "12 tonos mate y satinados para looks naturales y sofisticados",
+    "imagen": "imgs/Base de maquillaje.webp",
+    "calificacion": 5,
+    "etiqueta": "Nuevo",
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "maquillaje",
+    "nombre": "Labial Hidratante",
+    "descripcion": "Hidratación intensa y color duradero con manteca de karité",
+    "imagen": "imgs/Base de maquillaje.webp",
+    "calificacion": 3.7,
+    "etiqueta": null,
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "solar",
+    "nombre": "Protector Solar Corporal SPF 50",
+    "descripcion": "Protección UVA/UVB con ingredientes naturales y antioxidantes",
+    "imagen": "imgs/Protector solar.jpg",
+    "calificacion": 4.7,
+    "etiqueta": "Nuevo",
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "solar",
+    "nombre": "Protector Solar Facial SPF 30",
+    "descripcion": "Textura ligera y no grasa, ideal para uso diario",
+    "imagen": "imgs/Protector solar.jpg",
+    "calificacion": 4,
+    "etiqueta": null,
+    "etiqueta_clase": null
+  },
+  {
+    "categoria": "solar",
+    "nombre": "Protector Solar en Spray SPF 30",
+    "descripcion": "Fácil aplicación y resistente al agua hasta 80 minutos",
+    "imagen": "imgs/Protector solar.jpg",
+    "calificacion": 5,
+    "etiqueta": "Bestseller",
+    "etiqueta_clase": "bestseller"
+  },
+  {
+    "categoria": "solar",
+    "nombre": "After Sun Calmante",
+    "descripcion": "Ayuda a calmar la piel después de la exposición solar con aloe vera",
+    "imagen": "imgs/Protector solar.jpg",
+    "calificacion": 3.6,
+    "etiqueta": null,
+    "etiqueta_clase": null
+  }
+]

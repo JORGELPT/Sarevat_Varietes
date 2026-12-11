@@ -1,0 +1,14 @@
+{
+  "name": "sarevat-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "API de productos de Sarevat Varietes con Postgres en Filess",
+  "main": "server.cjs",
+  "scripts": {
+    "db:setup": "node crear-tabla.cjs",
+    "start": "node server.cjs"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
