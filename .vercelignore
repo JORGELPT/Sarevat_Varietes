@@ -1,0 +1,7 @@
+# Archivos que solo se usan en tu PC y no se suben a Vercel
+api/server.cjs
+api/crear-tabla.cjs
+api/schema.sql
+api/productos.json
+api/.env.example
+api/.env
