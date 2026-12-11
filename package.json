@@ -1,0 +1,9 @@
+{
+  "name": "sarevat-varietes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio de Sarevat Varietes en Vercel: páginas en proyecto/ y API en api/",
+  "dependencies": {
+    "pg": "^8.23.1"
+  }
+}
